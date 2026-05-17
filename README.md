@@ -337,8 +337,8 @@ Areas of interest:
 
 ## GitHub
 
-Add your GitHub profile here.
+https://github.com/matheus-santos-araujo
 
 ## LinkedIn
 
-Add your LinkedIn profile here.
+https://www.linkedin.com/in/matheus-ara%C3%BAjo-msc-55a64912b/
