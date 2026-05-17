@@ -1,0 +1,35 @@
+mkdir -p ~/projects
+cd ~/projects
+
+mkdir customer-churn-mlops
+cd customer-churn-mlops
+
+mkdir -p data/raw
+mkdir -p data/processed
+mkdir -p notebooks
+mkdir -p artifacts
+mkdir -p app
+mkdir -p src
+mkdir -p tests
+
+code .
+python3 -m venv venv
+source venv/bin/activate
+touch requirements.txt
+pip install -r requirements.txt
+touch notebooks/01_eda.ipynb
+
+docker --version
+docker run hello-world
+touch app/main.py
+touch Dockerfile
+docker build -t churn-api .
+docker images
+docker run -p 8000:8000 churn-api
+docker ps
+docker stop <id>
+
+git init
+git add .
+git commit -m "Initial project structure"
+touch .gitignore
