@@ -56,6 +56,7 @@ Docker Container
 * Seaborn
 * Scikit-learn
 * XGBoost
+* SHAP explainability
 
 ## MLOps & Deployment
 
@@ -170,7 +171,7 @@ The following models were evaluated:
 
 * Logistic Regression
 * Random Forest
-* Gradient Boosting
+* MLP
 * XGBoost
 
 ---
@@ -292,6 +293,7 @@ This project demonstrates practical experience with:
 * Model Evaluation
 * Hyperparameter Tuning
 * Machine Learning Pipelines
+* Interpretability
 
 ## MLOps
 
@@ -301,6 +303,8 @@ This project demonstrates practical experience with:
 * Docker Containers
 * Reproducible Environments
 * Deployment Workflow
+* Logging
+* DVC integration
 
 ---
 
@@ -308,13 +312,11 @@ This project demonstrates practical experience with:
 
 Possible future enhancements:
 
-* SHAP explainability
 * CI/CD pipelines
 * Cloud deployment
 * Automated retraining
 * Monitoring and drift detection
 * Unit and integration tests
-* DVC integration
 * Airflow pipelines
 
 ---
